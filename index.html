@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Srijoni Cultural Society – Durga Puja 2026 | Bengali Cultural Association</title>
+<meta name="description" content="Srijoni Cultural Society celebrates Durga Puja and Bengali culture through community events, social initiatives, and cultural programmes. Join us for Sharadotsav 2026."/>
+<meta name="keywords" content="Srijoni, Durga Puja 2026, Bengali cultural society, Sharadotsav, Bengali community, Puja celebration, cultural association"/>
+<meta name="author" content="Srijoni Cultural Society"/>
+<meta name="robots" content="index, follow"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Srijoni Cultural Society – Durga Puja 2026"/>
+<meta property="og:description" content="Celebrating Bengali culture, Durga Puja, and community togetherness. Join Srijoni for Sharadotsav 2026."/>
+<meta property="og:image" content="assets/og-image.jpg"/>
+<meta property="og:url" content="https://www.srijoni.org"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Srijoni Cultural Society – Durga Puja 2026"/>
+<meta name="twitter:description" content="Celebrating Bengali culture, Durga Puja, and community togetherness."/>
+<!-- Structured Data for AEO/GEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Srijoni Cultural Society",
+  "description": "A Bengali cultural association celebrating Durga Puja, Rabindra Jayanti, and community social initiatives.",
+  "url": "https://www.srijoni.org",
+  "sameAs": ["https://www.facebook.com/srijoni","https://www.instagram.com/srijoni"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-9810998868",
+    "email": "connect@srijoni.org"
+  },
+  "event": {
+    "@type": "Event",
+    "name": "Durga Puja 2026 – Sharadotsav",
+    "description": "Annual Durga Puja celebrations by Srijoni Cultural Society",
+    "startDate": "2026-10-16",
+    "endDate": "2026-10-21",
+    "location": {
+      "@type": "Place",
+      "name": "Gaur Grandeur Park",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sector 119",
+        "addressLocality": "Noida",
+        "addressCountry": "IN"
+      }
+    }
+  }
+}
+</script>
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+/* ===== RESET & ROOT ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --gold:#C8922A;
+  --deep-red:#8B1A1A;
+  --saffron:#E8650A;
+  --cream:#FDF6E3;
+  --dark:#1A0A00;
+  --text-dark:#2C1810;
+  --text-muted:#6B4423;
+  --bg:#0D0500;
+  --bg2:#0A0300;
+  --border:rgba(200,146,42,0.18);
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--cream);font-family:'Inter',sans-serif;overflow-x:hidden;}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+.reveal-left.visible{opacity:1;transform:translateX(0);}
+.reveal-right{opacity:0;transform:translateX(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+.reveal-right.visible{opacity:1;transform:translateX(0);}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:1rem 3rem;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(to bottom,rgba(13,5,0,0.97),transparent);transition:background 0.3s;}
+nav.scrolled{background:rgba(10,3,0,0.98);}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.6rem;letter-spacing:0.15em;color:var(--gold);text-decoration:none;flex-shrink:0;}
+.nav-links{display:flex;gap:1.8rem;list-style:none;align-items:center;}
+.nav-links a{color:rgba(253,246,227,0.75);text-decoration:none;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;transition:color 0.3s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-donate{padding:0.5rem 1.4rem;background:var(--gold);color:var(--dark)!important;font-weight:500;border-radius:0;}
+.nav-donate:hover{background:var(--saffron)!important;color:#fff!important;}
+/* Hamburger */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--gold);transition:all 0.3s;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-menu{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background:rgba(10,3,0,0.98);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-size:1.3rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(253,246,227,0.8);text-decoration:none;font-family:'Playfair Display',serif;transition:color 0.3s;}
+.mobile-menu a:hover{color:var(--gold);}
+
+/* ===== COMMON SECTION STYLES ===== */
+section{padding:6rem 2rem;}
+.section-inner{max-width:1100px;margin:0 auto;}
+.section-label{font-size:0.7rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);line-height:1.2;margin-bottom:1.2rem;}
+.section-body{font-size:1rem;line-height:1.85;color:rgba(253,246,227,0.72);max-width:680px;}
+.divider{width:60px;height:1px;background:var(--gold);margin:1.2rem 0 2rem;}
+.divider.center{margin:1.2rem auto 2rem;}
+.text-center{text-align:center;}
+.text-center .section-body{margin:0 auto;}
+.btn{display:inline-block;padding:0.9rem 2.5rem;font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:all 0.35s;font-family:'Inter',sans-serif;border:none;}
+.btn-gold{background:var(--gold);color:var(--dark);font-weight:500;}
+.btn-gold:hover{background:var(--saffron);color:#fff;}
+.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold);}
+.btn-outline:hover{background:var(--gold);color:var(--dark);}
+
+/* ===== HERO ===== */
+.hero{height:100vh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;filter:brightness(1.2);}
+.hero-canvas{position:absolute;inset:0;width:100%;height:100%;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(13,5,0,0.0) 0%,rgba(13,5,0,0.1) 50%,rgba(13,5,0,0.85) 100%);}
+.hero-content{position:relative;z-index:2;text-align:center;padding:2rem;}
+.hero-eyebrow{font-size:0.72rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;opacity:0.9;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(3.5rem,8vw,7rem);line-height:1.05;margin-bottom:1rem;}
+.hero-title span{display:block;}
+.hero-title .accent{color:var(--gold);font-style:italic;}
+.hero-subtitle{font-size:0.95rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(253,246,227,0.6);margin-bottom:3rem;}
+.hero-btns{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:0.5rem;opacity:0.45;}
+.scroll-hint span{font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;}
+.scroll-line{width:1px;height:55px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollPulse 2s ease-in-out infinite;}
+@keyframes scrollPulse{0%,100%{opacity:0.3;transform:scaleY(0.7);}50%{opacity:1;transform:scaleY(1);}}
+
+/* ===== ABOUT US ===== */
+.about{background:var(--bg);}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;}
+.about-quote{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);font-style:italic;margin:2rem 0 0.5rem;line-height:1.3;}
+.about-quote-trans{font-size:0.82rem;color:rgba(253,246,227,0.4);letter-spacing:0.08em;}
+.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem;}
+.stat-box{padding:1.5rem;border:1px solid var(--border);background:var(--bg2);}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--gold);}
+.stat-label{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(253,246,227,0.5);margin-top:0.3rem;}
+
+/* ===== PRESIDENT MODAL ===== */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(5,2,0,0.88);z-index:2000;align-items:center;justify-content:center;padding:2rem;}
+.modal-overlay.open{display:flex;}
+.modal-box{background:#120600;border:1px solid var(--border);max-width:620px;width:100%;padding:3rem;position:relative;max-height:85vh;overflow-y:auto;}
+.modal-close{position:absolute;top:1.2rem;right:1.5rem;font-size:1.5rem;color:rgba(253,246,227,0.4);cursor:pointer;background:none;border:none;transition:color 0.3s;}
+.modal-close:hover{color:var(--gold);}
+.modal-label{font-size:0.68rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;}
+.modal-title{font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:0.5rem;}
+.modal-subtitle{font-size:0.78rem;color:rgba(253,246,227,0.45);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1.5rem;}
+.modal-divider{width:40px;height:1px;background:var(--gold);margin-bottom:1.8rem;}
+.modal-body{font-size:0.95rem;line-height:1.9;color:rgba(253,246,227,0.72);}
+.modal-body p{margin-bottom:1rem;}
+.modal-sig{margin-top:2rem;font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);font-size:1.1rem;}
+
+/* ===== PUJA SECTION ===== */
+.puja{background:var(--bg2);}
+.puja-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-bottom:5rem;}
+.puja-significance{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin:3rem 0;}
+.sig-card{padding:2rem 1.5rem;border:1px solid var(--border);background:var(--bg);position:relative;overflow:hidden;transition:border-color 0.3s;}
+.sig-card:hover{border-color:rgba(200,146,42,0.5);}
+.sig-card::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.4s;}
+.sig-card:hover::before{transform:scaleX(1);}
+.sig-icon{font-size:2rem;margin-bottom:1rem;}
+.sig-name{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);margin-bottom:0.5rem;}
+.sig-text{font-size:0.82rem;line-height:1.65;color:rgba(253,246,227,0.55);}
+
+/* Pillars grid (key attractions) */
+.pillars-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;border:1px solid var(--border);margin-top:2rem;}
+.pillar-card{padding:2.5rem 2rem;background:var(--bg);border:1px solid rgba(200,146,42,0.08);transition:all 0.4s;position:relative;overflow:hidden;}
+.pillar-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,146,42,0.06),transparent);opacity:0;transition:opacity 0.4s;}
+.pillar-card:hover::before{opacity:1;}
+.pillar-card:hover{border-color:rgba(200,146,42,0.35);}
+.pillar-num{font-family:'Playfair Display',serif;font-size:3.2rem;color:rgba(200,146,42,0.1);font-weight:700;line-height:1;margin-bottom:0.5rem;}
+.pillar-title{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);margin-bottom:0.6rem;}
+.pillar-text{font-size:0.82rem;line-height:1.7;color:rgba(253,246,227,0.55);}
+
+/* Timeline */
+.timeline-track{max-width:800px;margin:3rem auto 0;position:relative;}
+.timeline-track::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,rgba(200,146,42,0.4),transparent);}
+.t-event{display:flex;align-items:flex-start;gap:2rem;margin-bottom:3rem;position:relative;}
+.t-event:nth-child(odd){flex-direction:row-reverse;text-align:right;}
+.t-event:nth-child(even){text-align:left;}
+.t-dot{flex-shrink:0;width:12px;height:12px;border-radius:50%;background:var(--gold);position:absolute;left:50%;transform:translateX(-50%) translateY(4px);box-shadow:0 0 12px rgba(200,146,42,0.5);}
+.t-content{flex:1;max-width:calc(50% - 2rem);}
+.t-day{font-size:0.68rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
+.t-name{font-family:'Playfair Display',serif;font-size:1.05rem;margin-bottom:0.4rem;}
+.t-desc{font-size:0.8rem;color:rgba(253,246,227,0.5);line-height:1.6;}
+
+/* Puja 2026 */
+.puja-2026{margin-top:5rem;border-top:1px solid var(--border);padding-top:4rem;}
+.puja-2026-tabs{display:flex;gap:0;flex-wrap:wrap;margin:2.5rem 0 0;border-bottom:1px solid var(--border);}
+.p-tab{padding:0.85rem 1.8rem;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;border:none;background:transparent;color:rgba(253,246,227,0.45);transition:all 0.3s;border-bottom:2px solid transparent;margin-bottom:-1px;}
+.p-tab.active,.p-tab:hover{color:var(--gold);border-bottom-color:var(--gold);}
+.p-tab-content{display:none;padding:2.5rem 0;}
+.p-tab-content.active{display:block;}
+.schedule-table{width:100%;border-collapse:collapse;margin-top:1rem;}
+.schedule-table th{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);padding:0.7rem 1rem;text-align:left;border-bottom:1px solid var(--border);}
+.schedule-table td{padding:0.9rem 1rem;font-size:0.88rem;color:rgba(253,246,227,0.7);border-bottom:1px solid rgba(200,146,42,0.07);}
+.schedule-table tr:hover td{background:rgba(200,146,42,0.04);}
+.venue-map{width:100%;height:320px;background:var(--bg2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-top:1.5rem;position:relative;overflow:hidden;}
+.venue-map p{font-size:0.8rem;color:rgba(253,246,227,0.35);letter-spacing:0.15em;text-transform:uppercase;}
+.cultural-prog{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1.5rem;}
+.prog-card{padding:1.5rem;border:1px solid var(--border);background:var(--bg);}
+.prog-date{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
+.prog-name{font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:0.3rem;}
+.prog-time{font-size:0.78rem;color:rgba(253,246,227,0.4);}
+
+/* ===== SOCIAL ACTIVITIES ===== */
+.social{background:var(--bg);}
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:3rem;}
+.activity-card{border:1px solid var(--border);background:var(--bg2);overflow:hidden;transition:border-color 0.35s,transform 0.35s;}
+.activity-card:hover{border-color:rgba(200,146,42,0.5);transform:translateY(-4px);}
+.activity-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative;}
+.activity-img.ai1{background:linear-gradient(135deg,#1A0800,#3A1200);}
+.activity-img.ai2{background:linear-gradient(135deg,#001A10,#003A20);}
+.activity-img.ai3{background:linear-gradient(135deg,#1A001A,#3A003A);}
+.activity-img.ai4{background:linear-gradient(135deg,#1A1000,#3A2800);}
+.activity-body{padding:1.5rem;}
+.activity-name{font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.5rem;color:var(--cream);}
+.activity-desc{font-size:0.82rem;line-height:1.65;color:rgba(253,246,227,0.55);}
+.activity-tag{display:inline-block;margin-top:0.8rem;font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,146,42,0.35);padding:0.25rem 0.7rem;}
+
+/* ===== GALLERY ===== */
+.gallery{background:#060100;text-align:center;}
+.gallery-tabs{display:flex;gap:0;justify-content:center;margin:2.5rem 0 0;border-bottom:1px solid var(--border);}
+.g-tab{padding:0.85rem 2.5rem;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;border:none;background:transparent;color:rgba(253,246,227,0.45);transition:all 0.3s;border-bottom:2px solid transparent;margin-bottom:-1px;}
+.g-tab.active,.g-tab:hover{color:var(--gold);border-bottom-color:var(--gold);}
+.g-content{display:none;padding:2.5rem 0;}
+.g-content.active{display:block;}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(3,160px);gap:4px;max-width:1100px;margin:0 auto;}
+.mosaic-cell{overflow:hidden;position:relative;cursor:pointer;}
+.mosaic-cell:nth-child(1){grid-column:1/4;grid-row:1/3;}
+.mosaic-cell:nth-child(2){grid-column:4/6;grid-row:1/2;}
+.mosaic-cell:nth-child(3){grid-column:6/7;grid-row:1/3;}
+.mosaic-cell:nth-child(4){grid-column:4/5;grid-row:2/3;}
+.mosaic-cell:nth-child(5){grid-column:5/6;grid-row:2/3;}
+.mosaic-cell:nth-child(6){grid-column:1/3;grid-row:3/4;}
+.mosaic-cell:nth-child(7){grid-column:3/5;grid-row:3/4;}
+.mosaic-cell:nth-child(8){grid-column:5/7;grid-row:3/4;}
+.mosaic-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:0.68rem;letter-spacing:0.2em;color:rgba(253,246,227,0.35);text-transform:uppercase;transition:transform 0.6s ease;}
+.mosaic-cell:hover .mosaic-inner{transform:scale(1.06);}
+.mosaic-label{position:absolute;bottom:0;left:0;right:0;padding:0.8rem;background:linear-gradient(to top,rgba(13,5,0,0.85),transparent);font-size:0.68rem;letter-spacing:0.12em;color:rgba(253,246,227,0.7);text-transform:uppercase;opacity:0;transition:opacity 0.3s;}
+.mosaic-cell:hover .mosaic-label{opacity:1;}
+.c1{background:#1A0800;}.c2{background:#0F0A02;}.c3{background:#140000;}.c4{background:#02100A;}.c5{background:#1A0300;}.c6{background:#0A0A00;}.c7{background:#180A14;}.c8{background:#000A1A;}
+.gallery-note{margin-top:1.5rem;font-size:0.75rem;color:rgba(253,246,227,0.28);letter-spacing:0.15em;text-transform:uppercase;}
+
+/* ===== SPONSORS ===== */
+.sponsors{background:var(--bg2);}
+.sponsors-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.5rem;margin-top:3rem;max-width:1000px;margin-left:auto;margin-right:auto;}
+.sponsor-card{border:1px solid var(--border);background:var(--bg);height:100px;display:flex;align-items:center;justify-content:center;transition:border-color 0.3s;}
+.sponsor-card:hover{border-color:rgba(200,146,42,0.45);}
+.sponsor-card span{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(253,246,227,0.2);}
+.sponsors-cta{text-align:center;margin-top:2.5rem;font-size:0.85rem;color:rgba(253,246,227,0.45);}
+.sponsors-cta a{color:var(--gold);text-decoration:none;}
+
+/* ===== JOIN US ===== */
+.join{background:linear-gradient(135deg,#100400,#1A0800);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.join-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start;max-width:1100px;margin:0 auto;}
+.membership-types{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem;}
+.mem-type{padding:1.2rem;border:1px solid var(--border);cursor:pointer;transition:border-color 0.3s,background 0.3s;}
+.mem-type:hover,.mem-type.selected{border-color:var(--gold);background:rgba(200,146,42,0.05);}
+.mem-type-name{font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:0.3rem;}
+.mem-type-desc{font-size:0.75rem;color:rgba(253,246,227,0.45);line-height:1.5;}
+.join-form{display:grid;gap:1rem;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.form-group{display:flex;flex-direction:column;gap:0.4rem;}
+.form-group label{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(253,246,227,0.5);}
+.form-group input,.form-group select,.form-group textarea{padding:0.85rem 1rem;background:rgba(253,246,227,0.04);border:1px solid rgba(200,146,42,0.25);color:var(--cream);font-family:'Inter',sans-serif;font-size:0.9rem;outline:none;transition:border 0.3s;-webkit-appearance:none;}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(253,246,227,0.25);}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);}
+.form-group select option{background:#120600;}
+.form-group textarea{resize:vertical;min-height:90px;}
+.form-submit{margin-top:0.5rem;}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--bg);}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start;max-width:1100px;margin:0 auto;}
+.contact-items{display:flex;flex-direction:column;gap:1.8rem;margin-top:1rem;}
+.contact-item{display:flex;gap:1.2rem;align-items:flex-start;}
+.contact-icon{font-size:1.4rem;margin-top:0.1rem;flex-shrink:0;}
+.contact-label{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.3rem;}
+.contact-val{font-size:0.9rem;color:rgba(253,246,227,0.7);line-height:1.6;}
+.contact-map{width:100%;height:340px;background:var(--bg2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;position:relative;}
+.contact-map p{font-size:0.78rem;color:rgba(253,246,227,0.3);letter-spacing:0.15em;text-transform:uppercase;}
+.social-links-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem;}
+.social-link{padding:0.5rem 1.2rem;border:1px solid var(--border);color:rgba(253,246,227,0.55);text-decoration:none;font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;transition:all 0.3s;}
+.social-link:hover{border-color:var(--gold);color:var(--gold);}
+
+/* ===== DONATE ===== */
+.donate{background:var(--bg2);text-align:center;}
+.donate-inner{max-width:700px;margin:0 auto;}
+.donate-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;margin:2.5rem 0;}
+.donate-opt{padding:2rem 1.5rem;border:1px solid var(--border);background:var(--bg);cursor:pointer;transition:all 0.3s;}
+.donate-opt:hover,.donate-opt.selected{border-color:var(--gold);background:rgba(200,146,42,0.06);}
+.donate-amount{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--gold);}
+.donate-label{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(253,246,227,0.45);margin-top:0.3rem;}
+.donate-bank{margin:2rem 0;padding:1.5rem;border:1px solid var(--border);background:var(--bg);text-align:left;}
+.bank-title{font-size:0.7rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;}
+.bank-row{display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid rgba(200,146,42,0.08);font-size:0.85rem;}
+.bank-row:last-child{border-bottom:none;}
+.bank-key{color:rgba(253,246,227,0.45);}
+.bank-val{color:rgba(253,246,227,0.8);font-weight:500;}
+
+/* ===== FOOTER ===== */
+footer{background:#050100;padding:5rem 2rem 2rem;}
+.footer-inner{max-width:1100px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:4rem;}
+.footer-brand .footer-logo{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--gold);letter-spacing:0.2em;display:block;margin-bottom:0.5rem;}
+.footer-tagline{font-size:0.72rem;letter-spacing:0.25em;color:rgba(253,246,227,0.3);text-transform:uppercase;margin-bottom:1.5rem;}
+.footer-brand p{font-size:0.85rem;line-height:1.8;color:rgba(253,246,227,0.45);margin-bottom:1rem;}
+.footer-reg{font-size:0.7rem;color:rgba(253,246,227,0.25);line-height:1.8;}
+.footer-col h4{font-size:0.68rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:0.7rem;}
+.footer-col ul li a{font-size:0.8rem;color:rgba(253,246,227,0.45);text-decoration:none;transition:color 0.3s;letter-spacing:0.05em;}
+.footer-col ul li a:hover{color:var(--gold);}
+.footer-social{display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1rem;}
+.footer-social a{width:36px;height:36px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:rgba(253,246,227,0.45);text-decoration:none;font-size:0.75rem;transition:all 0.3s;}
+.footer-social a:hover{border-color:var(--gold);color:var(--gold);}
+/* FAQ */
+.footer-faq{border-top:1px solid var(--border);padding:2.5rem 0;}
+.faq-title{font-size:0.68rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:0;}
+.faq-item{border-bottom:1px solid rgba(200,146,42,0.1);}
+.faq-q{width:100%;padding:1rem 0.5rem 1rem 0;background:none;border:none;color:rgba(253,246,227,0.65);font-size:0.85rem;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:color 0.3s;font-family:'Inter',sans-serif;}
+.faq-q:hover{color:var(--gold);}
+.faq-q span.faq-icon{font-size:1rem;color:var(--gold);flex-shrink:0;transition:transform 0.3s;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.35s ease;font-size:0.82rem;color:rgba(253,246,227,0.45);line-height:1.7;padding:0 0.5rem;}
+.faq-item.open .faq-a{max-height:200px;padding-bottom:1rem;}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+/* Footer bottom */
+.footer-bottom{border-top:1px solid rgba(200,146,42,0.1);padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-copy{font-size:0.72rem;color:rgba(253,246,227,0.2);}
+.footer-legal{display:flex;gap:1.5rem;flex-wrap:wrap;}
+.footer-legal a{font-size:0.72rem;color:rgba(253,246,227,0.35);text-decoration:none;transition:color 0.3s;letter-spacing:0.08em;}
+.footer-legal a:hover{color:var(--gold);}
+
+/* ===== POLICY MODALS ===== */
+.policy-modal .modal-box{max-width:700px;}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .about-layout,.puja-intro-grid,.join-grid,.contact-grid,.footer-top{grid-template-columns:1fr;gap:2.5rem;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .faq-list{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .mosaic{grid-template-columns:repeat(3,1fr);grid-template-rows:auto;}
+  .mosaic-cell{grid-column:auto!important;grid-row:auto!important;height:140px;}
+  .timeline-track::before{left:16px;}
+  .t-event,.t-event:nth-child(odd){flex-direction:column;text-align:left;padding-left:2.5rem;}
+  .t-dot{left:10px;transform:none;}
+  .t-content{max-width:100%;}
+  section{padding:4rem 1.5rem;}
+  .puja-2026-tabs{overflow-x:auto;}
+  .p-tab{padding:0.8rem 1.2rem;font-size:0.7rem;white-space:nowrap;}
+}
+@media(max-width:600px){
+  .hero-title{font-size:clamp(2.8rem,12vw,4rem);}
+  .footer-top{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .donate-options{grid-template-columns:1fr 1fr;}
+  .membership-types{grid-template-columns:1fr;}
+  .about-stats{grid-template-columns:1fr 1fr;}
+  nav{padding:1rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobileMenu()">About Us</a>
+  <a href="#puja" onclick="closeMobileMenu()">Puja</a>
+  <a href="#social" onclick="closeMobileMenu()">Social Activities</a>
+  <a href="#gallery" onclick="closeMobileMenu()">Gallery</a>
+  <a href="#sponsors" onclick="closeMobileMenu()">Sponsors</a>
+  <a href="#join" onclick="closeMobileMenu()">Join Us</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="#donate" onclick="closeMobileMenu()">Donate</a>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav id="mainNav">
+  <a class="nav-logo" href="#">SRIJONI</a>
+  <ul class="nav-links">
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#puja">Puja</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#sponsors">Sponsors</a></li>
+    <li><a href="#join">Join Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#donate" class="nav-donate">Donate</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<div class="hero" id="home">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="assets/hero-video.mp4" type="video/mp4"/>
+  </video>
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Est. in tradition · Rooted in Bengal · Alive in community</p>
+    <h1 class="hero-title">
+      <span>Welcome to</span>
+      <span class="accent">Srijoni</span>
+    </h1>
+    <p class="hero-subtitle">Sharadotsav 2026 &nbsp;·&nbsp; Durga Puja</p>
+    <div class="hero-btns">
+      <a class="btn btn-outline" href="#about">Know More</a>
+      <a class="btn btn-gold" href="#join">Become a Member</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</div>
+
+<!-- ===== ABOUT US ===== -->
+<section class="about" id="about">
+  <div class="about-layout">
+    <div class="reveal-left">
+      <p class="section-label">Who we are</p>
+      <h2 class="section-title">A family away from home, bound by culture &amp; devotion</h2>
+      <div class="divider"></div>
+      <p class="section-body">Srijoni Cultural Society is a Bengali cultural association that carries the warmth of home to those living far from Bengal. Every year we gather — through prayer, song, dance, and togetherness — to celebrate the grandest festival of our heritage: <em>Durga Puja</em>.</p>
+      <p class="section-body" style="margin-top:1rem;">Beyond Puja, we are a community that believes in giving back — through blanket drives, cloth distribution, Mahalaya ceremonies, and Rabindra Jayanti celebrations. Our community is our pandal, and every member is family.</p>
+      <div style="margin-top:2rem;">
+        <button class="btn btn-outline" onclick="openModal('presidentModal')" aria-haspopup="dialog">President's Message</button>
+      </div>
+      <div class="about-quote">শ্রীজনি — যেখানে আনন্দ মেলে</div>
+      <div class="about-quote-trans">Srijoni — where joy finds its home</div>
+    </div>
+    <div class="reveal-right">
+      <div class="about-stats">
+        <div class="stat-box">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Years of celebrations</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Community members</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Annual events</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">4</div>
+          <div class="stat-label">CSR initiatives</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESIDENT MODAL -->
+<div class="modal-overlay" id="presidentModal" role="dialog" aria-modal="true" aria-labelledby="presidentModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('presidentModal')" aria-label="Close">&times;</button>
+    <p class="modal-label">A word from our leader</p>
+    <h2 class="modal-title" id="presidentModalTitle">President's Message</h2>
+    <p class="modal-subtitle">Amardeep Sarkar &nbsp;·&nbsp; President, Srijoni Cultural Society</p>
+    <div class="modal-divider"></div>
+    <div class="modal-body">
+      <p>Dear friends and fellow Bengalis,</p>
+      <p>It is with great pride and joy that I welcome you to Srijoni Cultural Society. What began as a small gathering of friends longing for the sights, sounds, and spirit of Bengal has grown into a vibrant community that celebrates not just Durga Puja, but everything that makes us who we are.</p>
+      <p>Durga Puja is more than a festival — it is a homecoming. It is the smell of shiuli flowers at dawn, the sound of dhak filling the air, and the sight of Ma Durga's eyes watching over all of us. Every year, when we come together to celebrate Sharadotsav, we are not just observing a tradition — we are passing it on.</p>
+      <p>Srijoni also stands for something beyond celebration. Our social initiatives — the blanket drives, cloth distribution, Mahalaya ceremonies — remind us that our culture is at its most beautiful when it serves others.</p>
+      <p>I invite each of you — whether you are a long-standing member or someone encountering us for the first time — to become part of this family. Together, let us ensure that "Asche bochor abar hobe."</p>
+    </div>
+    <div class="modal-sig">— [President Name]</div>
+  </div>
+</div>
+
+<!-- ===== PUJA SECTION ===== -->
+<section class="puja" id="puja">
+  <div class="section-inner">
+
+    <!-- What is Durga Puja -->
+    <div class="puja-intro-grid">
+      <div class="reveal-left">
+        <p class="section-label">The great festival</p>
+        <h2 class="section-title">What is Durga Puja?</h2>
+        <div class="divider"></div>
+        <p class="section-body">Durga Puja is the most significant Hindu festival in Bengal — a five-day celebration honouring Goddess Durga, the embodiment of divine feminine power and the triumph of good over evil. It is a UNESCO-recognised cultural heritage.</p>
+        <p class="section-body" style="margin-top:1rem;">More than a religious observance, Durga Puja is a cultural spectacle. Elaborately crafted pandals (temporary temples), classical music and dance performances, community feasts, and street celebrations transform entire cities and communities into living art.</p>
+      </div>
+      <div class="reveal-right">
+        <p class="section-label">Significance &amp; Prominence</p>
+        <h3 class="section-title" style="font-size:clamp(1.5rem,3vw,2.2rem);">The Sacred Days</h3>
+        <div class="divider"></div>
+        <div class="puja-significance">
+          <div class="sig-card">
+            <div class="sig-icon">🌙</div>
+            <div class="sig-name">Mahalaya</div>
+            <p class="sig-text">The dawn of the fortnight when Goddess Durga begins her journey to earth. Mahishasura Mardini plays on radio across Bengal.</p>
+          </div>
+          <div class="sig-card">
+            <div class="sig-icon">🪔</div>
+            <div class="sig-name">Navaratri</div>
+            <p class="sig-text">Nine nights of celebration — each day dedicated to a different form of the Goddess, culminating in the grand Puja days.</p>
+          </div>
+          <div class="sig-card">
+            <div class="sig-icon">🌸</div>
+            <div class="sig-name">Dashami</div>
+            <p class="sig-text">Vijaya Dashami — the day of victory and farewell. Sindur Khela, immersion processions, and bittersweet goodbyes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key Attractions -->
+    <div class="reveal">
+      <p class="section-label text-center" style="text-align:center;">Key Attractions</p>
+      <h2 class="section-title text-center" style="text-align:center;">Everything that makes Puja, Puja</h2>
+      <div class="divider center"></div>
+    </div>
+    <div class="pillars-grid reveal">
+      <div class="pillar-card">
+        <div class="pillar-num">01</div>
+        <h3 class="pillar-title">The Pandal</h3>
+        <p class="pillar-text">Elaborately crafted theme pandals that transport you to a world built from devotion, art, and tradition.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">02</div>
+        <h3 class="pillar-title">Dhunuchi Naach</h3>
+        <p class="pillar-text">The hypnotic dance with smouldering incense — the most intimate offering between devotee and goddess.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">03</div>
+        <h3 class="pillar-title">Sandhya Aarti</h3>
+        <p class="pillar-text">As dusk falls, hundreds of lamps illuminate the sky during the evening prayer — a moment of pure transcendence.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">04</div>
+        <h3 class="pillar-title">Cultural Shows</h3>
+        <p class="pillar-text">Rabindra Sangeet, classical dance, poetry, and theatre. Every evening a new performance, every night a memory.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">05</div>
+        <h3 class="pillar-title">Bhog &amp; Feast</h3>
+        <p class="pillar-text">Authentic khichuri bhog, luchi-alur dom, mishti doi — shared meals that taste like Bengal itself.</p>
+      </div>
+    </div>
+
+    <!-- Durga Puja 2026 -->
+    <div class="puja-2026 reveal">
+      <p class="section-label">Mark your calendar</p>
+      <h2 class="section-title">Durga Puja 2026</h2>
+      <div class="divider"></div>
+      <p class="section-body">We warmly invite you to join us for Sharadotsav 2026 — our grandest celebration yet. Five days of devotion, culture, community, and joy.</p>
+
+      <div class="puja-2026-tabs" role="tablist">
+        <button class="p-tab active" onclick="switchPujaTab('invitation')" role="tab" aria-selected="true">Invitation</button>
+        <button class="p-tab" onclick="switchPujaTab('schedule')" role="tab">Puja Schedule</button>
+        <button class="p-tab" onclick="switchPujaTab('attractions')" role="tab">Key Attractions</button>
+        <button class="p-tab" onclick="switchPujaTab('cultural')" role="tab">Cultural Programme</button>
+        <button class="p-tab" onclick="switchPujaTab('venue')" role="tab">Venue &amp; Map</button>
+      </div>
+
+      <div id="tab-invitation" class="p-tab-content active">
+        <p class="section-body">You are cordially invited to the Durga Puja 2026 celebration hosted by <strong>Srijoni Cultural Society</strong>. Come as you are — in devotion, in joy, in togetherness. Ma Durga awaits.</p>
+        <div style="margin-top:2rem;">
+          <a class="btn btn-gold" href="#join">Register &amp; RSVP</a>
+        </div>
+      </div>
+
+      <div id="tab-schedule" class="p-tab-content">
+        <table class="schedule-table" aria-label="Durga Puja 2026 schedule">
+          <thead>
+            <tr><th>Day</th><th>Date</th><th>Occasion</th><th>Timings</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Shashthi</td><td>16th October 2026</td><td>Bodhon &amp; Aadhivas</td><td>6:00 PM onwards</td></tr>
+            <tr><td>Saptami</td><td>17th October 2026</td><td>Saptami Puja &amp; Nabapatrika</td><td>6:00 AM – 10:00 PM</td></tr>
+            <tr><td>Ashtami</td><td>18th October 2026</td><td>Kumari Puja &amp; Sandhi Puja</td><td>All day</td></tr>
+            <tr><td>Navami</td><td>19th October 2026</td><td>Maha Navami Bhog &amp; Cultural Night</td><td>All day</td></tr>
+            <tr><td>Dashami</td><td>20th October 2026</td><td>Sindur Khela &amp; Visarjan</td><td>10:00 AM – evening</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:1rem;font-size:0.78rem;color:rgba(253,246,227,0.35);">* Timings are indicative and may vary slightly. Cultural programme schedule to be announced.</p>
+      </div>
+
+      <div id="tab-attractions" class="p-tab-content">
+        <p class="section-body">Highlights of Durga Puja 2026 include a themed pandal, evening Dhunuchi Naach competition, celebrity cultural performances, community bhog, children's corner, traditional crafts stalls, and Bengali street food.</p>
+      </div>
+
+      <div id="tab-cultural" class="p-tab-content">
+        <div class="cultural-prog">
+          <div class="prog-card">
+            <div class="prog-date">Saptami Evening</div>
+            <div class="prog-name">Rabindra Sangeet &amp; Classical Dance</div>
+            <div class="prog-time">7:00 PM – 9:30 PM</div>
+          </div>
+          <div class="prog-card">
+            <div class="prog-date">Ashtami Evening</div>
+            <div class="prog-name">Dhunuchi Naach Competition</div>
+            <div class="prog-time">6:30 PM – 8:30 PM</div>
+          </div>
+          <div class="prog-card">
+            <div class="prog-date">Navami Evening</div>
+            <div class="prog-name">Grand Cultural Night</div>
+            <div class="prog-time">7:00 PM – 10:30 PM</div>
+          </div>
+          <div class="prog-card">
+            <div class="prog-date">Dashami</div>
+            <div class="prog-name">Sindur Khela &amp; Farewell</div>
+            <div class="prog-time">10:00 AM – 1:00 PM</div>
+          </div>
+        </div>
+        <p style="margin-top:1.5rem;font-size:0.78rem;color:rgba(253,246,227,0.35);">* Full programme to be announced. Performers and timings subject to change.</p>
+      </div>
+
+      <div id="tab-venue" class="p-tab-content">
+        <p class="section-body"><strong>Venue:</strong> Gaur Grandeur Park, Sector 119, Noida</p>
+        <div class="venue-map" style="display:block;height:360px;padding:0;">
+          <iframe
+            src="https://maps.google.com/maps?q=Gaur+Grandeur+Park+Sector+119+Noida&output=embed"
+            width="100%" height="100%" style="border:0;filter:invert(90%) hue-rotate(180deg);"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Gaur Grandeur Park, Sector 119, Noida">
+          </iframe>
+        </div>
+        <p style="margin-top:1rem;font-size:0.82rem;color:rgba(253,246,227,0.5);">
+          Gaur Grandeur Park, Sector 119, Noida &nbsp;·&nbsp;
+          <a href="https://maps.app.goo.gl/ZNeue7AoT9q7Q8fa7" target="_blank" rel="noopener" style="color:var(--gold);">Open in Google Maps →</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Sacred Days Timeline -->
+    <div style="margin-top:5rem;" class="reveal">
+      <p class="section-label text-center" style="text-align:center;">The five days</p>
+      <h2 class="section-title text-center" style="text-align:center;">The Most Sacred Days</h2>
+      <div class="divider center"></div>
+      <div class="timeline-track">
+        <div class="t-event">
+          <div class="t-dot"></div>
+          <div class="t-content"><div class="t-day">Day 1 · Shashthi</div><div class="t-name">Bodhon — The Awakening</div><p class="t-desc">The goddess is welcomed. The pandal is consecrated. Festivities begin at dusk with Aadhivas and Amantran.</p></div>
+          <div style="flex:1;"></div>
+        </div>
+        <div class="t-event">
+          <div class="t-dot"></div>
+          <div style="flex:1;"></div>
+          <div class="t-content"><div class="t-day">Day 2 · Saptami</div><div class="t-name">Saptami Puja</div><p class="t-desc">The Nabapatrika ritual at dawn. The Kolabou is bathed, the sacred threads tied, the puja in full swing.</p></div>
+        </div>
+        <div class="t-event">
+          <div class="t-dot"></div>
+          <div class="t-content"><div class="t-day">Day 3 · Ashtami</div><div class="t-name">Kumari Puja &amp; Sandhi Puja</div><p class="t-desc">The holiest day. A young girl is worshipped as the living goddess. Sandhi Puja at the boundary of Ashtami and Navami.</p></div>
+          <div style="flex:1;"></div>
+        </div>
+        <div class="t-event">
+          <div class="t-dot"></div>
+          <div style="flex:1;"></div>
+          <div class="t-content"><div class="t-day">Day 4 · Navami</div><div class="t-name">Maha Navami</div><p class="t-desc">Grand bhog, cultural performances through the evening, and the poignant awareness that farewell is near.</p></div>
+        </div>
+        <div class="t-event">
+          <div class="t-dot"></div>
+          <div class="t-content"><div class="t-day">Day 5 · Dashami</div><div class="t-name">Vijaya Dashami — Sindur Khela</div><p class="t-desc">Women apply sindur on the goddess and each other. Tears and laughter. Ma returns home. "Asche bochor abar hobe."</p></div>
+          <div style="flex:1;"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SOCIAL ACTIVITIES ===== -->
+<section class="social" id="social">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <p class="section-label">Giving back</p>
+      <h2 class="section-title">Social &amp; Community Activities</h2>
+      <div class="divider center"></div>
+      <p class="section-body">At Srijoni, culture and community go hand in hand. Beyond celebrations, we actively engage in social initiatives that touch lives and strengthen the bonds of our community.</p>
+    </div>
+    <div class="activity-grid">
+      <div class="activity-card reveal">
+        <div class="activity-img ai1" role="img" aria-label="Rabindra Jayanti celebration">🎵</div>
+        <div class="activity-body">
+          <h3 class="activity-name">Rabindra Jayanti</h3>
+          <p class="activity-desc">An annual tribute to the poet laureate of Bengal, Rabindranath Tagore. An evening of Tagore's songs, poetry recitation, and dance performances celebrating his timeless legacy.</p>
+          <span class="activity-tag">Cultural</span>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="activity-img ai2" role="img" aria-label="Blanket drive initiative">🧣</div>
+        <div class="activity-body">
+          <h3 class="activity-name">Blanket Drive</h3>
+          <p class="activity-desc">Every winter, Srijoni distributes blankets to the underprivileged — ensuring warmth reaches those who need it most. A small act of compassion, a large act of love.</p>
+          <span class="activity-tag">CSR</span>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="activity-img ai3" role="img" aria-label="Cloth distribution drive">👗</div>
+        <div class="activity-body">
+          <h3 class="activity-name">Cloth Distribution Drive</h3>
+          <p class="activity-desc">Srijoni organises annual cloth distribution drives for those in need — bringing dignity and warmth to families through community generosity.</p>
+          <span class="activity-tag">CSR</span>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="activity-img ai4" role="img" aria-label="Mahalaya ceremony">🌅</div>
+        <div class="activity-body">
+          <h3 class="activity-name">Mahalaya Ceremony</h3>
+          <p class="activity-desc">As dawn breaks on Mahalaya, we gather to listen to Mahishasura Mardini and welcome the arrival of Goddess Durga. A tradition that connects generations.</p>
+          <span class="activity-tag">Cultural</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <p class="section-label">Moments captured</p>
+  <h2 class="section-title">Gallery</h2>
+  <div class="divider center"></div>
+
+  <div class="gallery-tabs" role="tablist">
+    <button class="g-tab active" onclick="switchGalleryTab('puja')" role="tab" aria-selected="true">Durga Puja Events</button>
+    <button class="g-tab" onclick="switchGalleryTab('social')" role="tab">Social &amp; Community</button>
+  </div>
+
+  <div id="gtab-puja" class="g-content active">
+    <div class="mosaic" role="list">
+      <div class="mosaic-cell c1" role="listitem"><div class="mosaic-inner">Pratima</div><div class="mosaic-label">The Idol</div></div>
+      <div class="mosaic-cell c2" role="listitem"><div class="mosaic-inner">Aarti</div><div class="mosaic-label">Sandhya Aarti</div></div>
+      <div class="mosaic-cell c3" role="listitem"><div class="mosaic-inner">Dhak</div><div class="mosaic-label">The Drummers</div></div>
+      <div class="mosaic-cell c4" role="listitem"><div class="mosaic-inner">Dance</div><div class="mosaic-label">Cultural Night</div></div>
+      <div class="mosaic-cell c5" role="listitem"><div class="mosaic-inner">Bhog</div><div class="mosaic-label">Community Feast</div></div>
+      <div class="mosaic-cell c6" role="listitem"><div class="mosaic-inner">Children</div><div class="mosaic-label">Little Devotees</div></div>
+      <div class="mosaic-cell c7" role="listitem"><div class="mosaic-inner">Sindur</div><div class="mosaic-label">Sindur Khela</div></div>
+      <div class="mosaic-cell c8" role="listitem"><div class="mosaic-inner">Visarjan</div><div class="mosaic-label">The Farewell</div></div>
+    </div>
+  </div>
+
+  <div id="gtab-social" class="g-content">
+    <div class="mosaic" role="list">
+      <div class="mosaic-cell c4" role="listitem"><div class="mosaic-inner">Tagore</div><div class="mosaic-label">Rabindra Jayanti</div></div>
+      <div class="mosaic-cell c2" role="listitem"><div class="mosaic-inner">Winter</div><div class="mosaic-label">Blanket Drive</div></div>
+      <div class="mosaic-cell c7" role="listitem"><div class="mosaic-inner">Cloth</div><div class="mosaic-label">Cloth Drive</div></div>
+      <div class="mosaic-cell c1" role="listitem"><div class="mosaic-inner">Dawn</div><div class="mosaic-label">Mahalaya</div></div>
+      <div class="mosaic-cell c8" role="listitem"><div class="mosaic-inner">Community</div><div class="mosaic-label">Together</div></div>
+      <div class="mosaic-cell c3" role="listitem"><div class="mosaic-inner">Smiles</div><div class="mosaic-label">Joy &amp; Giving</div></div>
+      <div class="mosaic-cell c5" role="listitem"><div class="mosaic-inner">Service</div><div class="mosaic-label">CSR</div></div>
+      <div class="mosaic-cell c6" role="listitem"><div class="mosaic-inner">Culture</div><div class="mosaic-label">Heritage</div></div>
+    </div>
+  </div>
+
+  <p class="gallery-note">Photos will be updated as events are captured · Share yours with us</p>
+</section>
+
+<!-- ===== SPONSORS ===== -->
+<section class="sponsors" id="sponsors">
+  <div class="section-inner text-center">
+    <p class="section-label">Our partners</p>
+    <h2 class="section-title">Sponsors &amp; Supporters</h2>
+    <div class="divider center"></div>
+    <p class="section-body">We are grateful to our sponsors and partner brands who make Sharadotsav possible. Their support fuels our celebrations and community initiatives.</p>
+    <div class="sponsors-grid reveal">
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+      <div class="sponsor-card"><span>Sponsor Logo</span></div>
+    </div>
+    <p class="sponsors-cta">Interested in sponsoring? <a href="#contact">Get in touch with us →</a></p>
+  </div>
+</section>
+
+<!-- ===== JOIN US ===== -->
+<section class="join" id="join">
+  <div class="join-grid">
+    <div class="reveal-left">
+      <p class="section-label">Be part of it</p>
+      <h2 class="section-title">Join the Srijoni Family</h2>
+      <div class="divider"></div>
+      <p class="section-body">Whether you want to celebrate Puja, volunteer for our social initiatives, or simply stay connected to your Bengali roots — there is a place for you here.</p>
+      <div class="membership-types" style="margin-top:2rem;">
+        <div class="mem-type selected" onclick="selectMemType(this,'member')">
+          <div class="mem-type-name">Member</div>
+          <p class="mem-type-desc">Join as an active member of Srijoni Cultural Society.</p>
+        </div>
+        <div class="mem-type" onclick="selectMemType(this,'volunteer')">
+          <div class="mem-type-name">Volunteer</div>
+          <p class="mem-type-desc">Help us organise events and social activities.</p>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <form class="join-form" onsubmit="handleJoinSubmit(event)" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="join-fname">First Name</label>
+            <input type="text" id="join-fname" name="firstName" placeholder="Amit" required/>
+          </div>
+          <div class="form-group">
+            <label for="join-lname">Last Name</label>
+            <input type="text" id="join-lname" name="lastName" placeholder="Bose" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="join-email">Email Address</label>
+          <input type="email" id="join-email" name="email" placeholder="you@example.com" required/>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="join-phone">Phone Number</label>
+            <input type="tel" id="join-phone" name="phone" placeholder="+91 98765 43210"/>
+          </div>
+          <div class="form-group">
+            <label for="join-city">City</label>
+            <input type="text" id="join-city" name="city" placeholder="Your city"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="join-type">Membership Type</label>
+          <select id="join-type" name="type">
+            <option value="member">Member</option>
+            <option value="volunteer">Volunteer</option>
+            <option value="sponsor">Sponsor</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="join-msg">Any Message (Optional)</label>
+          <textarea id="join-msg" name="message" placeholder="Tell us a little about yourself…"></textarea>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-gold" style="width:100%;">Submit Registration</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT US ===== -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+    <div class="reveal-left">
+      <p class="section-label">Get in touch</p>
+      <h2 class="section-title">Contact Us</h2>
+      <div class="divider"></div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-val">Gaur Grandeur Park<br/>Sector 119, Noida</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-val"><a href="tel:+919810998868" style="color:inherit;text-decoration:none;">+91 98109 98868</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-val"><a href="mailto:connect@srijoni.org" style="color:inherit;text-decoration:none;">connect@srijoni.org</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="social-links-row" style="margin-top:2rem;">
+        <a href="https://www.facebook.com/durgapujanoida119" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">Facebook</a>
+        <a href="https://www.instagram.com/srijoni119" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">Instagram</a>
+        <a href="https://chat.whatsapp.com/DPyZF0YP4DxDrWh6P9FtNd" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">WhatsApp</a>
+        <a href="https://www.youtube.com/@teamsrijoni300" target="_blank" rel="noopener" class="social-link" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <div class="contact-map" style="display:block;padding:0;">
+        <iframe
+          src="https://maps.google.com/maps?q=Gaur+Grandeur+Park+Sector+119+Noida&output=embed"
+          width="100%" height="100%" style="border:0;filter:invert(90%) hue-rotate(180deg);"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Srijoni venue – Gaur Grandeur Park, Sector 119, Noida">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DONATE ===== -->
+<section class="donate" id="donate">
+  <div class="donate-inner">
+    <p class="section-label">Support us</p>
+    <h2 class="section-title">Make a Donation</h2>
+    <div class="divider center"></div>
+    <p class="section-body">Your generous support helps us organise Durga Puja celebrations and fund our community social initiatives. Every contribution, big or small, makes a difference.</p>
+    <div class="donate-options reveal">
+      <div class="donate-opt selected" onclick="selectDonate(this)">
+        <div class="donate-amount">₹500</div>
+        <div class="donate-label">Supporter</div>
+      </div>
+      <div class="donate-opt" onclick="selectDonate(this)">
+        <div class="donate-amount">₹1,000</div>
+        <div class="donate-label">Contributor</div>
+      </div>
+      <div class="donate-opt" onclick="selectDonate(this)">
+        <div class="donate-amount">₹2,500</div>
+        <div class="donate-label">Patron</div>
+      </div>
+      <div class="donate-opt" onclick="selectDonate(this)">
+        <div class="donate-amount">Custom</div>
+        <div class="donate-label">Your amount</div>
+      </div>
+    </div>
+    <div class="donate-bank reveal">
+      <div class="bank-title">Bank Transfer Details</div>
+      <div class="bank-row"><span class="bank-key">Account Name</span><span class="bank-val">Srijoni Cultural Society</span></div>
+      <div class="bank-row"><span class="bank-key">Account Number</span><span class="bank-val">250601001734</span></div>
+      <div class="bank-row"><span class="bank-key">IFSC Code</span><span class="bank-val">ICIC0002506</span></div>
+      <div class="bank-row"><span class="bank-key">Bank</span><span class="bank-val">ICICI Bank</span></div>
+      <div class="bank-row"><span class="bank-key">UPI ID</span><span class="bank-val">To be updated</span></div>
+    </div>
+    <a href="#join" class="btn btn-outline" style="margin-top:1rem;display:inline-block;">Donate via Membership →</a>
+    <p style="margin-top:1rem;font-size:0.75rem;color:rgba(253,246,227,0.3);">Payment gateway integration coming soon. For now, please use bank transfer or UPI.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">SRIJONI</span>
+        <div class="footer-tagline">A Bengali Cultural Society</div>
+        <p>Carrying the warmth of Bengal to our community — through festivals, culture, and service.</p>
+        <div class="footer-reg">
+          Society Reg. No.: GBN/04523.2019-2020<br/>
+          Darpan Reg. No.: UP/2023/0373568
+        </div>
+        <div class="footer-social" style="margin-top:1.2rem;">
+          <a href="https://www.facebook.com/durgapujanoida119" target="_blank" rel="noopener" aria-label="Facebook">Fb</a>
+          <a href="https://www.instagram.com/srijoni119" target="_blank" rel="noopener" aria-label="Instagram">Ig</a>
+          <a href="https://chat.whatsapp.com/DPyZF0YP4DxDrWh6P9FtNd" target="_blank" rel="noopener" aria-label="WhatsApp">Wa</a>
+          <a href="https://www.youtube.com/@teamsrijoni300" target="_blank" rel="noopener" aria-label="YouTube">Yt</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#puja">Puja</a></li>
+          <li><a href="#social">Social Activities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#sponsors">Sponsors</a></li>
+          <li><a href="#join">Join Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#donate">Donate</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#" onclick="openModal('privacyModal');return false;">Privacy Policy</a></li>
+          <li><a href="#" onclick="openModal('refundModal');return false;">Refund Policy</a></li>
+          <li><a href="#" onclick="openModal('termsModal');return false;">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:connect@srijoni.org">connect@srijoni.org</a></li>
+          <li><a href="tel:+919810998868">+91 98109 98868</a></li>
+          <li><a href="#contact">Find Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="footer-faq">
+      <div class="faq-title">Frequently Asked Questions</div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How can I become a member? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Fill in the registration form in the "Join Us" section above. We'll get in touch with you shortly with details on membership.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">When is Durga Puja 2026? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Durga Puja 2026 dates will be confirmed closer to the festival. Please check back or register to receive updates.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Is Puja entry free? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes, entry to the Puja pandal is free for all. Some special cultural events may have a nominal registration fee.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How can I volunteer? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Select "Volunteer" in the Join Us form and we'll be in touch. Volunteers are the backbone of Srijoni!</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How do I make a donation? <span class="faq-icon">+</span></button>
+          <div class="faq-a">You can donate via bank transfer or UPI using the details in the Donate section. A payment gateway is coming soon.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Can I sponsor the event? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Absolutely! We welcome sponsors and partners. Please reach out via the Contact section or email us directly.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Srijoni Cultural Society. All rights reserved.</div>
+      <div class="footer-legal">
+        <a href="#" onclick="openModal('privacyModal');return false;">Privacy Policy</a>
+        <a href="#" onclick="openModal('refundModal');return false;">Refund Policy</a>
+        <a href="#" onclick="openModal('termsModal');return false;">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== POLICY MODALS ===== -->
+<div class="modal-overlay policy-modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('privacyModal')" aria-label="Close">&times;</button>
+    <p class="modal-label">Legal</p>
+    <h2 class="modal-title" id="privacyModalTitle">Privacy Policy</h2>
+    <div class="modal-divider"></div>
+    <div class="modal-body">
+      <p>Srijoni Cultural Society is committed to protecting your privacy. Any personal information you provide (name, email, phone) is used solely for communication related to our events and activities.</p>
+      <p>We do not sell, trade, or share your personal information with third parties. Data collected through our website is stored securely and used only for the purposes of membership, event registration, and updates.</p>
+      <p>By submitting a form on this website, you consent to us contacting you regarding Srijoni activities. You may request removal from our mailing list at any time by emailing us.</p>
+      <p style="color:rgba(253,246,227,0.4);font-size:0.82rem;">Last updated: June 2026. Full policy to be drafted by legal counsel.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay policy-modal" id="refundModal" role="dialog" aria-modal="true" aria-labelledby="refundModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('refundModal')" aria-label="Close">&times;</button>
+    <p class="modal-label">Legal</p>
+    <h2 class="modal-title" id="refundModalTitle">Refund Policy</h2>
+    <div class="modal-divider"></div>
+    <div class="modal-body">
+      <p>Donations made to Srijoni Cultural Society are non-refundable, as they are used immediately for community and cultural activities.</p>
+      <p>For event registrations or membership fees, refund requests may be considered on a case-by-case basis if submitted at least 7 days prior to the event. Please contact us at info@srijoni.org for refund queries.</p>
+      <p style="color:rgba(253,246,227,0.4);font-size:0.82rem;">Last updated: June 2026. Full policy to be drafted by legal counsel prior to payment gateway integration.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay policy-modal" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('termsModal')" aria-label="Close">&times;</button>
+    <p class="modal-label">Legal</p>
+    <h2 class="modal-title" id="termsModalTitle">Terms &amp; Conditions</h2>
+    <div class="modal-divider"></div>
+    <div class="modal-body">
+      <p>By using this website or registering with Srijoni Cultural Society, you agree to the following terms:</p>
+      <p>All content on this website is the property of Srijoni Cultural Society and may not be reproduced without permission. Information submitted through forms is used solely for the purposes described in our Privacy Policy.</p>
+      <p>Srijoni Cultural Society reserves the right to modify event schedules, venues, and programmes without prior notice. We are not liable for any inconvenience caused by such changes.</p>
+      <p>Payment gateway transactions (when available) are governed by the payment provider's terms and conditions in addition to these terms.</p>
+      <p style="color:rgba(253,246,227,0.4);font-size:0.82rem;">Last updated: June 2026. Full T&C to be drafted by legal counsel prior to payment gateway integration.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+/* ----- Hero Canvas ----- */
+const canvas = document.getElementById('heroCanvas');
+const ctx = canvas.getContext('2d');
+let W, H, particles = [], time = 0;
+function resize(){W=canvas.width=canvas.offsetWidth;H=canvas.height=canvas.offsetHeight;}
+function Particle(){this.reset();}
+Particle.prototype.reset=function(){this.x=Math.random()*W;this.y=Math.random()*H;this.r=Math.random()*1.5+0.3;this.speed=Math.random()*0.4+0.1;this.life=Math.random()*Math.PI*2;this.drift=(Math.random()-0.5)*0.3;};
+for(let i=0;i<140;i++) particles.push(new Particle());
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  const grad=ctx.createRadialGradient(W*0.5,H*0.42,0,W*0.5,H*0.42,W*0.6);
+  grad.addColorStop(0,'rgba(90,35,0,0.5)');grad.addColorStop(0.4,'rgba(40,10,0,0.65)');grad.addColorStop(1,'rgba(5,1,0,0.95)');
+  ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+  const cx=W/2,cy=H*0.42;
+  for(let i=0;i<20;i++){const angle=(i/20)*Math.PI*2+time*0.003;const len=190+Math.sin(time*0.007+i)*35;const x2=cx+Math.cos(angle)*len;const y2=cy+Math.sin(angle)*len*0.5;const alpha=0.025+Math.sin(time*0.005+i*0.5)*0.015;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(x2,y2);ctx.strokeStyle=`rgba(200,146,42,${alpha})`;ctx.lineWidth=0.6;ctx.stroke();}
+  for(let i=0;i<6;i++){const r=45+i*40+Math.sin(time*0.004+i)*6;ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle=`rgba(200,146,42,${0.07-i*0.01})`;ctx.lineWidth=0.5;ctx.stroke();}
+  for(let p of particles){p.life+=0.018;p.x+=p.drift;p.y-=p.speed;if(p.y<-5||p.x<-5||p.x>W+5){p.reset();p.y=H+5;}const a=(Math.sin(p.life)*0.5+0.5)*0.55;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(220,160,60,${a})`;ctx.fill();}
+  time++;requestAnimationFrame(draw);
+}
+window.addEventListener('resize',resize);resize();draw();
+
+/* ----- Nav scroll effect ----- */
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>60);});
+
+/* ----- Mobile Menu ----- */
+function toggleMobileMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('hamburger').classList.toggle('open');
+  document.body.style.overflow=document.getElementById('mobileMenu').classList.contains('open')?'hidden':'';
+}
+function closeMobileMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+/* ----- Modals ----- */
+function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('.modal-overlay').forEach(m=>{m.addEventListener('click',function(e){if(e.target===this)closeModal(this.id);});});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal-overlay.open').forEach(m=>closeModal(m.id));});
+
+/* ----- Puja 2026 Tabs ----- */
+function switchPujaTab(name){
+  document.querySelectorAll('.p-tab').forEach((t,i)=>{t.classList.remove('active');t.setAttribute('aria-selected','false');});
+  document.querySelectorAll('.p-tab-content').forEach(c=>c.classList.remove('active'));
+  const tabs=['invitation','schedule','attractions','cultural','venue'];
+  const idx=tabs.indexOf(name);
+  document.querySelectorAll('.p-tab')[idx].classList.add('active');
+  document.querySelectorAll('.p-tab')[idx].setAttribute('aria-selected','true');
+  document.getElementById('tab-'+name).classList.add('active');
+}
+
+/* ----- Gallery Tabs ----- */
+function switchGalleryTab(name){
+  document.querySelectorAll('.g-tab').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-selected','false');});
+  document.querySelectorAll('.g-content').forEach(c=>c.classList.remove('active'));
+  const tabs=['puja','social'];
+  const idx=tabs.indexOf(name);
+  document.querySelectorAll('.g-tab')[idx].classList.add('active');
+  document.querySelectorAll('.g-tab')[idx].setAttribute('aria-selected','true');
+  document.getElementById('gtab-'+name).classList.add('active');
+}
+
+/* ----- Membership type ----- */
+function selectMemType(el,type){
+  document.querySelectorAll('.mem-type').forEach(m=>m.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('join-type').value=type;
+}
+
+/* ----- Donate options ----- */
+function selectDonate(el){
+  document.querySelectorAll('.donate-opt').forEach(d=>d.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+/* ----- Join form submit ----- */
+function handleJoinSubmit(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('button[type=submit]');
+  btn.textContent='Submitting…';btn.disabled=true;
+  setTimeout(()=>{btn.textContent='✓ Submitted! We\'ll be in touch.';btn.style.background='#2A6B2A';},1200);
+  // TODO: Wire up to actual backend / form service
+}
+
+/* ----- FAQ Accordion ----- */
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
+}
+
+/* ----- Scroll Reveal ----- */
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}});},{threshold:0.12});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
